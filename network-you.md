@@ -1,0 +1,1 @@
+merhaba ben kendimi network alanında geliştiriyorum
